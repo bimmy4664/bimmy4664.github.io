@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Displaying and Describing Categorical Data</title>
+<meta charset="UTF-8">
+</head>
+
+<body>
+<h1>Displaying and Describing Categorical Data</h1>
+
+<p>Let's say you wanted to know the gender distribution of the population, so you decided to ask a sample of 156 people their gender. There's only one problem. You don't know how to display the data you've collected! You have specified nominal answers from the people you've surveyed, so you know to list the data. But <i>how exactly</i> do you go about listing that data? Well fear not, because in General Maths, we have several methods of listing said data, which I will explain below.</p>
+<p>But first, let's see your data. Of the 200 people you surveyed, 71 listed their gender as Boy/Man, 60 listed their gender as Girl/Woman, 22 listed their gender as Non-Binary, and 3 listed their gender as some niche thing you've never heard of so you just put it as Other.</p>
+
+<p>Alright then, one way to display this data is through using a frequency table (shown below). This neatly organises all your data and shows both the number and the proportion of the sample who answered with a specific category.</p>
+<table>
+<tr>
+<th>Category (in practice this is just empty)</th>
+<th>Frequency</th>
+<th>% Freq.</th>
+</tr>
+<tr>
+<td>Boy/Man</td>
+<td>71</td>
+<td>45.5</td>
+</tr>
+<tr>
+<td>Girl/Woman</td>
+<td>60</td>
+<td>38.4</td>
+</tr>
+<tr>
+<td>Non-Binary</td>
+<td>22</td>
+<td>14.1</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>3</td>
+<td>1.9</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>156</td>
+<td>99.9</td>
+</tr>
+</table>
+<p>Note that the total percentage frequency does not exactly add up to 100%. This is because we add the rounded percentages, since displaying rounded numbers but then adding the unrounded numbers will lead to incoherent working out and thus lost marks. Adding the rounded percentages will avoid such mistakes, but it does lead to rounding error. But this error is accepted, as long as the error is within a percentage or smaller of 100%. Any larger difference and you've done something wrong with your math.</p>
+
+<p>Another way to display categorical data like this is to use a bar chart. This will provide a more visual representation of the data shown, and allows you to instantly see differences between the popularity of different categories.</p>
+<pre>
+
+      Freq.
+        |              ________
+     70-|             |        |
+        |             |        |             ________
+     60-|             |        |            |        |
+        |             |        |            |        |
+     50-|             |        |            |        |
+        |             |        |            |        |
+     40-|             |        |            |        |
+        |             |        |            |        |
+     30-|             |        |            |        |
+        |             |        |  ________  |        |
+     20-|             |        | |        | |        |
+        |             |        | |        | |        |
+     10-|   ________  |        | |        | |        |
+        |  |        | |        | |        | |        |
+      0-|-----------------------------------------------
+              Other     Boy/Man  Non-Binary Girl/Woman
+</pre>
+<p>Note that there are gaps between the bars. This is what distinguishes a bar chart from a histogram, which we'll discuss next page in the numerical data section.</p>
+
+<p>An alternative to a bar chart is a segmented bar chart, where the bars are stacked on top of each other. This is most useful with bivariate data, when <a href="../bivariate/2categorical.html">examining associations between two or more categorical variables</a>. But they can also be useful when displaying univariate data.</p>
+<pre>
+
+        %
+        |   ________
+    100-|  |........|      Key:
+        |  |aaaaaaaa|
+     90-|  |aaaaaaaa|      ...
+        |  |////////|      ... - Other
+     80-|  |////////|      ...
+        |  |////////|
+     70-|  |////////|      aaa
+        |  |////////|      aaa - Non-Binary
+     60-|  |////////|      aaa
+        |  |////////|
+     50-|  |////////|      ///
+        |  |MMMMMMMM|      /// - Girl/Woman
+     40-|  |MMMMMMMM|      ///
+        |  |MMMMMMMM|
+     30-|  |MMMMMMMM|      MMM
+        |  |MMMMMMMM|      MMM - Boy/Man
+     20-|  |MMMMMMMM|      MMM
+        |  |MMMMMMMM|
+     10-|  |MMMMMMMM|
+        |  |MMMMMMMM|
+      0-|---------------
+</pre>
+<p>Note that both regular bar charts and segmented bar charts can either have a frequency scale or percentage frequency scale, but not both. This is one disadvantage of bar charts compared to frequency tables. Another disadvantage of bar charts is when the bars fall in between the scale markings, leading to potential misreadings and errors when making the chart. The errors in these bar charts are particularly prominent, since I limited myself to increments to 5. I didn't use smaller increments because that would make the charts incredibly big with the way I'm making them. Stuff like this just doesn't really happen with frequency tables, but then again, it's much harder to interpret and spot patterns from a frequency table compared to a bar chart.</p>
+<p>Also note that for all of these graphs, I have put the categories in completely different orders for each graph. I can do this because this specific data is nominal (it has no real order). If the data here was ordinal, then I'd have to put the categories in a specific order on the graphs, either ascending or descending from one another.</p>
+
+<hr>
+
+<p>Finally to the second part of this, where we just describe the data that we just displayed! For categorical data, this is done through writing a small report. Don't worry, it isn't as bad as it sounds. The process is very formulaic and easy to implement.</p>
+<p>First, you should mention how many people participated in the survey and the question they were asked (156 and their gender in this case, respectively).</p>
+<p>And from there, you should mention each of the categories and their percentages, from highest to lowest percentages. We primarily just use percentages when describing categorical data in General Maths, since those are irrespective of sample size. Also, it's OK if you can't mention all the categories because there's just too many. I would just mention the top 5 or so categories, and then mention that the remainder of the categories got the remainder of the percentage. The final category you mention is always stated with the "remainder" instead of the exact percentage, since mentioning the exact percentage would be redundant. Also also, if there's a tie between two categories, then you should mention that both of the categories got the same percentage when descending down to them, and then carry on from there.</p>
+<p>Here's a sample report that I made for this set of data.</p>
+
+<p>156 people were surveyed on what their current gender is. The majority of participants identified as a Boy/Man, with 45.5% voting as such, followed by Girl/Woman with 38.4% of participants identifying as such. 14.1% of participants identified as Non-Binary, with the remainder of participants identifying as Other.</p>
+<hr>
+<p align="center"><a href="./datatypes.html">Previous: Types of Data</a> - <a href="./numerical.html">Next: Displaying and Describing Numerical Data</a></p>
+<p align="center"><a href="../../contents.html">Contents</a> - <a href="../../index.html">General Maths Home</a></p>
+<hr>
+
+</body>
+</html>
